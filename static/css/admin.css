@@ -1,0 +1,533 @@
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.user-info {
+    color: white;
+    font-weight: 600;
+}
+
+.btn-sm {
+    padding: 8px 16px;
+    font-size: 14px;
+}
+
+.btn-success {
+    background: #28a745;
+    color: white;
+}
+
+.btn-success:hover {
+    background: #218838;
+}
+
+.btn-danger {
+    background: #dc3545;
+    color: white;
+}
+
+.btn-danger:hover {
+    background: #c82333;
+}
+
+.btn-info {
+    background: #17a2b8;
+    color: white;
+}
+
+.btn-info:hover {
+    background: #138496;
+}
+
+.admin-tabs {
+    display: flex;
+    gap: 10px;
+    padding: 20px 30px;
+    background: #f8f9fa;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+#tabMusaitlikler .controls {
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tab-btn {
+    padding: 12px 24px;
+    border: none;
+    background: transparent;
+    border-bottom: 3px solid transparent;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    color: #6c757d;
+    transition: all 0.3s ease;
+}
+
+.tab-btn:hover {
+    color: #667eea;
+}
+
+.tab-btn.active {
+    color: #667eea;
+    border-bottom-color: #667eea;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.musaitlik-container {
+    padding: 30px;
+}
+
+.personel-section {
+    margin-bottom: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.personel-section:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.personel-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 15px 20px;
+    font-size: 1.1em;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.3s ease;
+}
+
+.personel-header:hover {
+    background: linear-gradient(135deg, #5568d3 0%, #6a3f8f 100%);
+}
+
+.personel-title-text {
+    flex: 1;
+}
+
+.gun-count {
+    font-size: 0.9em;
+    opacity: 0.9;
+    margin-right: 15px;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+
+.personel-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease, padding 0.3s ease;
+    padding: 0 20px;
+    background: #f8f9fa;
+}
+
+.personel-section.active .personel-content {
+    max-height: 2000px;
+    padding: 20px;
+}
+
+.gun-subsection {
+    margin-bottom: 20px;
+}
+
+.gun-subsection:last-child {
+    margin-bottom: 0;
+}
+
+.gun-title {
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.vardiya-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.vardiya-tag {
+    padding: 6px 12px;
+    background: #e9ecef;
+    border-radius: 20px;
+    font-size: 0.9em;
+    color: #495057;
+}
+
+.vardiya-tag.empty {
+    background: #fff3cd;
+    color: #856404;
+}
+
+/* Görünüm toggle butonları */
+.view-toggle {
+    display: flex;
+    gap: 10px;
+    margin-right: auto;
+}
+
+.view-btn {
+    padding: 10px 20px;
+    border: 2px solid #667eea;
+    background: white;
+    color: #667eea;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.view-btn:hover {
+    background: #f0f4ff;
+}
+
+.view-btn.active {
+    background: #667eea;
+    color: white;
+}
+
+/* Gün bazlı görünüm - Accordion */
+.accordion-item {
+    margin-bottom: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.accordion-item:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.accordion-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 15px 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    user-select: none;
+    transition: background 0.3s ease;
+}
+
+.accordion-header:hover {
+    background: linear-gradient(135deg, #5568d3 0%, #6a3f8f 100%);
+}
+
+.gun-title-text {
+    font-size: 1.2em;
+    font-weight: 600;
+    flex: 1;
+}
+
+.personel-count {
+    font-size: 0.9em;
+    opacity: 0.9;
+    margin-right: 15px;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+
+.accordion-icon {
+    font-size: 0.9em;
+    transition: transform 0.3s ease;
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease, padding 0.3s ease;
+    padding: 0 20px;
+    background: #f8f9fa;
+}
+
+.accordion-item.active .accordion-content {
+    max-height: 2000px;
+    padding: 20px;
+}
+
+.gun-personel-item {
+    padding: 15px;
+    margin-bottom: 15px;
+    background: white;
+    border-radius: 8px;
+    border-left: 4px solid #667eea;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease;
+}
+
+.gun-personel-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.gun-personel-item:last-child {
+    margin-bottom: 0;
+}
+
+.gun-personel-name {
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 10px;
+}
+
+.empty-day {
+    text-align: center;
+    padding: 30px;
+    color: #6c757d;
+    font-style: italic;
+    background: white;
+    border-radius: 8px;
+}
+
+/* Gün bazlı görünüm - Vardiya saatlerine göre */
+.vardiya-item-gun {
+    margin-bottom: 20px;
+    background: white;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.vardiya-item-gun:last-child {
+    margin-bottom: 0;
+}
+
+.vardiya-header-gun {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 12px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+}
+
+.vardiya-saat-text {
+    font-size: 1.1em;
+}
+
+.personel-count-small {
+    font-size: 0.85em;
+    opacity: 0.9;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 4px 10px;
+    border-radius: 15px;
+}
+
+.personel-list-gun {
+    padding: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.personel-tag {
+    padding: 8px 14px;
+    background: #e9ecef;
+    border-radius: 20px;
+    font-size: 0.95em;
+    color: #495057;
+    border: 1px solid #dee2e6;
+    transition: all 0.2s ease;
+}
+
+.personel-tag:hover {
+    background: #667eea;
+    color: white;
+    border-color: #667eea;
+    transform: translateY(-2px);
+    box-shadow: 0 2px 6px rgba(102, 126, 234, 0.3);
+}
+
+/* Responsive - Mobile */
+@media (max-width: 768px) {
+    .admin-tabs {
+        padding: 15px;
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .tab-btn {
+        width: 100%;
+        padding: 14px 20px;
+        min-height: 44px; /* Touch-friendly */
+        font-size: 15px;
+        text-align: center;
+    }
+    
+    #tabMusaitlikler .controls {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .view-toggle {
+        width: 100%;
+        flex-direction: column;
+        margin-right: 0;
+    }
+    
+    .view-btn {
+        width: 100%;
+        padding: 12px 16px;
+        min-height: 44px;
+    }
+    
+    .musaitlik-container {
+        padding: 15px;
+    }
+    
+    .personel-section {
+        margin-bottom: 12px;
+    }
+    
+    .personel-header {
+        padding: 12px 15px;
+        font-size: 1em;
+    }
+    
+    .personel-content {
+        padding: 15px !important;
+    }
+    
+    .gun-subsection {
+        margin-bottom: 15px;
+    }
+    
+    .gun-title {
+        font-size: 0.95em;
+        margin-bottom: 8px;
+    }
+    
+    .vardiya-tags {
+        gap: 6px;
+    }
+    
+    .vardiya-tag {
+        padding: 6px 10px;
+        font-size: 0.85em;
+    }
+    
+    .accordion-item {
+        margin-bottom: 12px;
+    }
+    
+    .accordion-header {
+        padding: 12px 15px;
+    }
+    
+    .gun-title-text {
+        font-size: 1.1em;
+    }
+    
+    .accordion-content {
+        padding: 15px !important;
+    }
+    
+    .vardiya-item-gun {
+        margin-bottom: 15px;
+    }
+    
+    .vardiya-header-gun {
+        padding: 10px 12px;
+    }
+    
+    .vardiya-saat-text {
+        font-size: 1em;
+    }
+    
+    .personel-list-gun {
+        padding: 12px;
+        gap: 8px;
+    }
+    
+    .personel-tag {
+        padding: 8px 12px;
+        font-size: 0.9em;
+    }
+    
+    .gun-personel-item {
+        padding: 12px;
+        margin-bottom: 12px;
+    }
+    
+    .gun-personel-name {
+        font-size: 0.95em;
+    }
+    
+    .empty-day {
+        padding: 20px 15px;
+        font-size: 0.9em;
+    }
+}
+
+@media (max-width: 480px) {
+    .admin-tabs {
+        padding: 10px;
+    }
+    
+    .tab-btn {
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+    
+    .musaitlik-container {
+        padding: 10px;
+    }
+    
+    .personel-header {
+        padding: 10px 12px;
+        font-size: 0.95em;
+    }
+    
+    .gun-title-text {
+        font-size: 1em;
+    }
+    
+    .accordion-content {
+        padding: 12px !important;
+    }
+    
+    .vardiya-header-gun {
+        padding: 8px 10px;
+    }
+    
+    .vardiya-saat-text {
+        font-size: 0.9em;
+    }
+    
+    .personel-list-gun {
+        padding: 10px;
+    }
+    
+    .personel-tag {
+        padding: 6px 10px;
+        font-size: 0.85em;
+    }
+}
+

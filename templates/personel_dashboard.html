@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#667eea">
+    <title>Müsaitlik Seçimi - Vardiya Otomasyon</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/personel.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📅 Müsaitlik Seçimi</h1>
+            <div class="header-actions">
+                <span class="user-info">👤 {{ session.username }}</span>
+                <a href="{{ url_for('logout') }}" class="btn btn-secondary btn-sm">Çıkış</a>
+            </div>
+        </header>
+
+        <div class="controls">
+            <button id="btnKaydet" class="btn btn-primary">
+                <span class="icon">💾</span>
+                Müsaitlikleri Kaydet
+            </button>
+        </div>
+
+        <div id="message" class="message hidden"></div>
+
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Yükleniyor...</p>
+        </div>
+
+        <div id="musaitlikContainer" class="musaitlik-container">
+            <!-- Müsaitlik seçimleri buraya yüklenecek -->
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/personel.js') }}"></script>
+</body>
+</html>
+

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardiya Otomasyon Sistemi</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>☕ Vardiya Otomasyon Sistemi</h1>
+            <p class="subtitle">Haftalık Vardiya Programı Yönetimi</p>
+        </header>
+
+        <div class="controls">
+            <button id="btnOlustur" class="btn btn-primary">
+                <span class="icon">🔄</span>
+                Yeni Vardiya Programı Oluştur
+            </button>
+            <button id="btnYenile" class="btn btn-secondary">
+                <span class="icon">↻</span>
+                Programı Yenile
+            </button>
+        </div>
+
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>İşlem yapılıyor...</p>
+        </div>
+
+        <div id="message" class="message hidden"></div>
+
+        <div id="programContainer" class="program-container">
+            <!-- Vardiya programı buraya yüklenecek -->
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
+

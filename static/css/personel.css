@@ -1,0 +1,188 @@
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.user-info {
+    color: white;
+    font-weight: 600;
+}
+
+.btn-sm {
+    padding: 8px 16px;
+    font-size: 14px;
+}
+
+.musaitlik-container {
+    padding: 30px;
+}
+
+.gun-section {
+    margin-bottom: 30px;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    overflow: hidden;
+    background: white;
+}
+
+.gun-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 15px 20px;
+    font-size: 1.2em;
+    font-weight: 600;
+}
+
+.gun-content {
+    padding: 20px;
+}
+
+.vardiya-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.vardiya-checkbox {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: white;
+}
+
+.vardiya-checkbox:hover {
+    border-color: #667eea;
+    background: #f8f9ff;
+}
+
+.vardiya-checkbox input[type="checkbox"] {
+    margin-right: 10px;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.vardiya-checkbox input[type="checkbox"]:checked + label {
+    color: #667eea;
+    font-weight: 600;
+}
+
+.vardiya-checkbox label {
+    cursor: pointer;
+    flex: 1;
+    color: #495057;
+}
+
+.vardiya-checkbox.checked {
+    border-color: #667eea;
+    background: #f0f4ff;
+}
+
+.vardiya-checkbox.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background: #f5f5f5;
+}
+
+.vardiya-checkbox.disabled input[type="checkbox"] {
+    cursor: not-allowed;
+}
+
+.vardiya-checkbox.disabled label {
+    cursor: not-allowed;
+    color: #999;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #6c757d;
+}
+
+.empty-state-icon {
+    font-size: 4em;
+    margin-bottom: 20px;
+    opacity: 0.5;
+}
+
+/* Responsive - Mobile */
+@media (max-width: 768px) {
+    .musaitlik-container {
+        padding: 15px;
+    }
+    
+    .gun-section {
+        margin-bottom: 20px;
+    }
+    
+    .gun-header {
+        padding: 12px 15px;
+        font-size: 1.1em;
+    }
+    
+    .gun-content {
+        padding: 15px;
+    }
+    
+    .vardiya-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    
+    .vardiya-checkbox {
+        padding: 14px; /* Touch-friendly */
+        min-height: 44px; /* iOS/Android touch target */
+    }
+    
+    .vardiya-checkbox input[type="checkbox"] {
+        width: 22px;
+        height: 22px;
+        margin-right: 12px;
+    }
+    
+    .vardiya-checkbox label {
+        font-size: 15px;
+    }
+    
+    .empty-state {
+        padding: 40px 15px;
+    }
+    
+    .empty-state-icon {
+        font-size: 3em;
+    }
+    
+    .empty-state-text {
+        font-size: 1em;
+    }
+}
+
+@media (max-width: 480px) {
+    .musaitlik-container {
+        padding: 10px;
+    }
+    
+    .gun-header {
+        font-size: 1em;
+        padding: 10px 12px;
+    }
+    
+    .gun-content {
+        padding: 12px;
+    }
+    
+    .vardiya-checkbox {
+        padding: 12px;
+    }
+    
+    .vardiya-checkbox label {
+        font-size: 14px;
+    }
+}
+

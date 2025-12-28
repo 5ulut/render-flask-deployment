@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#667eea">
+    <title>Admin Paneli - Vardiya Otomasyon</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚙️ Admin Paneli</h1>
+            <div class="header-actions">
+                <span class="user-info">👤 {{ session.username }}</span>
+                <a href="{{ url_for('logout') }}" class="btn btn-secondary btn-sm">Çıkış</a>
+            </div>
+        </header>
+
+        <div class="admin-tabs">
+            <button class="tab-btn active" data-tab="musaitlikler">📋 Müsaitlikler</button>
+            <button class="tab-btn" data-tab="vardiya">📅 Vardiya Programı</button>
+        </div>
+
+        <!-- Müsaitlikler Tab -->
+        <div id="tabMusaitlikler" class="tab-content active">
+            <div class="controls">
+                <div class="view-toggle">
+                    <button id="btnPersonelGorunum" class="view-btn active" data-view="personel">
+                        👤 Personel Bazlı
+                    </button>
+                    <button id="btnGunGorunum" class="view-btn" data-view="gun">
+                        📅 Gün Bazlı
+                    </button>
+                </div>
+                <button id="btnYenile" class="btn btn-secondary">
+                    <span class="icon">↻</span>
+                    Yenile
+                </button>
+            </div>
+
+            <div id="musaitlikContainer" class="musaitlik-container">
+                <!-- Müsaitlikler buraya yüklenecek -->
+            </div>
+        </div>
+
+        <!-- Vardiya Programı Tab -->
+        <div id="tabVardiya" class="tab-content">
+            <div class="controls">
+                <button id="btnVardiyaOlustur" class="btn btn-primary">
+                    <span class="icon">🔄</span>
+                    Vardiya Programı Oluştur
+                </button>
+                <button id="btnExcelIndir" class="btn btn-success">
+                    <span class="icon">📥</span>
+                    Vardiya Excel İndir
+                </button>
+                <button id="btnMusaitlikExcelIndir" class="btn btn-info">
+                    <span class="icon">📋</span>
+                    Müsaitlik Excel İndir
+                </button>
+                <button id="btnProgramYenile" class="btn btn-secondary">
+                    <span class="icon">↻</span>
+                    Programı Yenile
+                </button>
+                <button id="btnVeritabaniSifirla" class="btn btn-danger">
+                    <span class="icon">🗑️</span>
+                    Veritabanını Sıfırla
+                </button>
+            </div>
+
+            <div id="message" class="message hidden"></div>
+
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>İşlem yapılıyor...</p>
+            </div>
+
+            <div id="programContainer" class="program-container">
+                <!-- Vardiya programı buraya yüklenecek -->
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/admin.js') }}"></script>
+</body>
+</html>
+

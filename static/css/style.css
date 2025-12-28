@@ -1,0 +1,437 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.subtitle {
+    font-size: 1.1em;
+    opacity: 0.9;
+}
+
+.controls {
+    padding: 30px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    background: #f8f9fa;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.btn-secondary {
+    background: #6c757d;
+    color: white;
+}
+
+.btn .icon {
+    font-size: 1.2em;
+}
+
+.loading {
+    text-align: center;
+    padding: 40px;
+}
+
+.loading.hidden {
+    display: none;
+}
+
+.spinner {
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #667eea;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 20px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.message {
+    margin: 20px 30px;
+    padding: 15px 20px;
+    border-radius: 8px;
+    font-weight: 500;
+    display: none;
+}
+
+.message.show {
+    display: block;
+}
+
+.message.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.message.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.program-container {
+    padding: 30px;
+}
+
+.gun-section {
+    margin-bottom: 40px;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.gun-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 15px 20px;
+    font-size: 1.3em;
+    font-weight: 600;
+}
+
+.gun-content {
+    padding: 20px;
+    background: #f8f9fa;
+}
+
+.rol-group {
+    margin-bottom: 25px;
+}
+
+.rol-group:last-child {
+    margin-bottom: 0;
+}
+
+.rol-title {
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #667eea;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.rol-title .rol-icon {
+    font-size: 1.3em;
+}
+
+.vardiya-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 15px;
+}
+
+.vardiya-item {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #667eea;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease;
+}
+
+.vardiya-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.vardiya-item.eksik {
+    border-left-color: #dc3545;
+    background: #fff5f5;
+}
+
+.vardiya-personel {
+    font-size: 1.1em;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.vardiya-personel.eksik {
+    color: #dc3545;
+}
+
+.vardiya-saat {
+    font-size: 0.95em;
+    color: #6c757d;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.vardiya-saat::before {
+    content: "🕐";
+    font-size: 1em;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #6c757d;
+}
+
+.empty-state-icon {
+    font-size: 4em;
+    margin-bottom: 20px;
+    opacity: 0.5;
+}
+
+.empty-state-text {
+    font-size: 1.2em;
+}
+
+/* Responsive - Tablet */
+@media (max-width: 1024px) {
+    .container {
+        border-radius: 0;
+        margin: 0;
+    }
+    
+    body {
+        padding: 0;
+    }
+    
+    header {
+        padding: 20px;
+    }
+    
+    header h1 {
+        font-size: 2em;
+    }
+    
+    .controls {
+        padding: 20px;
+        flex-wrap: wrap;
+    }
+    
+    .vardiya-list {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    }
+}
+
+/* Responsive - Mobile */
+@media (max-width: 768px) {
+    header {
+        padding: 15px;
+    }
+    
+    header h1 {
+        font-size: 1.5em;
+        margin-bottom: 5px;
+    }
+    
+    .header-actions {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+    
+    .header-actions .btn {
+        width: 100%;
+    }
+
+    .controls {
+        padding: 15px;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .btn {
+        width: 100%;
+        justify-content: center;
+        padding: 14px 20px; /* Touch-friendly minimum 44px height */
+        font-size: 15px;
+        min-height: 44px; /* iOS/Android touch target minimum */
+    }
+    
+    .btn-sm {
+        padding: 10px 16px;
+        min-height: 40px;
+    }
+
+    .vardiya-list {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    
+    .vardiya-item {
+        padding: 12px;
+    }
+
+    .program-container {
+        padding: 15px;
+    }
+    
+    .gun-section {
+        margin-bottom: 20px;
+    }
+    
+    .gun-header {
+        padding: 12px 15px;
+        font-size: 1.1em;
+    }
+    
+    .gun-content {
+        padding: 15px;
+    }
+    
+    .rol-title {
+        font-size: 1.1em;
+        margin-bottom: 12px;
+    }
+    
+    .message {
+        margin: 15px;
+        padding: 12px 15px;
+        font-size: 14px;
+    }
+    
+    .loading {
+        padding: 30px 20px;
+    }
+    
+    .spinner {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* Responsive - Small Mobile */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.3em;
+    }
+    
+    .controls {
+        padding: 10px;
+    }
+    
+    .btn {
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+    
+    .program-container {
+        padding: 10px;
+    }
+    
+    .gun-header {
+        font-size: 1em;
+        padding: 10px 12px;
+    }
+    
+    .gun-content {
+        padding: 12px;
+    }
+    
+    .vardiya-item {
+        padding: 10px;
+    }
+    
+    .vardiya-personel {
+        font-size: 1em;
+    }
+    
+    .vardiya-saat {
+        font-size: 0.85em;
+    }
+    
+    .message {
+        margin: 10px;
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+}
+
+/* Rol renkleri */
+.rol-barista .rol-title {
+    border-bottom-color: #8b4513;
+}
+
+.rol-garson .rol-title {
+    border-bottom-color: #28a745;
+}
+
+.rol-mutfak .rol-title {
+    border-bottom-color: #ffc107;
+}
+
+.rol-barista .vardiya-item {
+    border-left-color: #8b4513;
+}
+
+.rol-garson .vardiya-item {
+    border-left-color: #28a745;
+}
+
+.rol-mutfak .vardiya-item {
+    border-left-color: #ffc107;
+}
+
